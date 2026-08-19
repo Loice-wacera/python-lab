@@ -12,3 +12,8 @@ def main():
     print(f"{number} degrees Celsius is equal to {fah_result} degrees Fahrenheit.")      
 if __name__ == "__main__":
     main()
+    from utils import square,is_even,celsious_to_fahrenheit, greet
+
+    def main():
+        # ... your existing code ...
+        print(greet("Loice"))
